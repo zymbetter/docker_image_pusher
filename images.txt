@@ -1,1 +1,1 @@
-bladex/sentinel-dashboard:1.8.10
+ghcr.io/openclaw/openclaw:v2026.12.4
